@@ -42,6 +42,18 @@ Contact Information
             [🌐 View My Portfolio](https://devaroopa.github.io/devaroopa-portfolio-website/)
             
 ---
+---
+
+## 🚀 Featured Project
+
+### TeamForge – Engineering Student Platform
+
+- Developed a web platform for engineering students.
+- Created a student-focused website interface.
+- Live Website: [View TeamForge](https://devaroopa.github.io/teamforge-student-platform-website/)
+- GitHub Repository: [View Source Code](https://github.com/devaroopa/teamforge-student-platform-website)
+
+---
 
 # 📚 Currently Learning
 
